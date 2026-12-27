@@ -1,0 +1,2 @@
+# Upstream 4.0.3 includes all indirect motor-to-Throat paths (PR #2).
+humandesign-api @ git+https://github.com/dturkuler/humandesign_api.git@b68b9c15d3bf4376225ab8b0afc979cd61a6c47f
